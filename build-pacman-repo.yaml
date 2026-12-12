@@ -25,6 +25,9 @@ members:
   - directory: imhex
     allow-failure: true
   - directory: kwin-scripts-xeros-tiling-window-manager
+  # Release recipe (GitHub tag tarball); refreshed by btaudioctl's release
+  # workflow, by PR, when a REGISTRY_TOKEN secret is set there.
+  - directory: btaudioctl
   - directory: ipscan
 
   # Ghidra extensions (ghidra-ext-*) are not members here on purpose. Each pins
